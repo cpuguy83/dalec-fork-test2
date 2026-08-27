@@ -1,4 +1,4 @@
-FROM --platform=${BUILDPLATFORM} golang:1.26.4@sha256:32c0e6e5c4f6707717051091b4d0b077464a679eaab563e11474efc5328e2aa5 AS go
+FROM --platform=${BUILDPLATFORM} golang:1.26.6@sha256:0d1d3a794be25f809dd2cb3160d8c73276c4056a9f8242a138e908ddeee7b6b6 AS go
 
 FROM go  AS frontend-build
 WORKDIR /build
